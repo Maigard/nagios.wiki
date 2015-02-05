@@ -1,4 +1,4 @@
-This file contains configuration for all contacts. To create contacts, you can use the `nagios_contact` provider within your recipes.  
+This file contains the nagios configuration for all contacts. To create contacts, you can use the `nagios_contact` provider within your recipes.  
 Example:
 ```
 nagios_contact 'root' do
