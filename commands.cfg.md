@@ -13,4 +13,10 @@ obj = Nagios::Command.create('check_nrpe_alive')
 obj.command_line = '$USER1$/check_nrpe -H $HOSTADDRESS$ -t 20'
 ```
   
+Configurable items are:
+```
+command_name	check_pop  
+command_line	/usr/local/nagios/libexec/check_pop -H $HOSTADDRESS$	
+```
+   
 [More information about commands can be found here](http://nagios.sourceforge.net/docs/3_0/objectdefinitions.html#command)
