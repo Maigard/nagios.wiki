@@ -7,7 +7,7 @@ nagios_hostgroup 'windows' do
 end
 ```
 
-To create contacts as objects, you call the create method on the class. The problem here is that you cannot add members by name, but you will need to convert them also into objects and push them into the object.
+To create hostgroups as objects, you call the create method on the class. The problem here is that you cannot add members by name, but you will need to convert them also into objects and push them into the object.
 Example:
 ```ruby
 hostgroup = Nagios::Hostgroup.create('windows')
