@@ -1,6 +1,5 @@
 ## commands.cfg
-The commands.cfg holds the configuration for all commands.  
-To create commands, you can use the `nagios_command` provider within your recipes.  
+The commands.cfg holds the configuration for all commands. To create commands, you can use the `nagios_command` provider within your recipes.  
 Example:
 ```
 nagios_command 'check_nrpe_alive' do
