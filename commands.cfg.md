@@ -1,4 +1,4 @@
-This file contains configuration for all commands. To create commands, you can use the `nagios_command` provider within your recipes.  
+This file contains the nagios configuration for all commands. To create commands, you can use the `nagios_command` provider within your recipes.  
 Example:
 ```
 nagios_command 'check_nrpe_alive' do
