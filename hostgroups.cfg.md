@@ -20,8 +20,5 @@ or
 
 hostgroup.push(Nagios::Host.create('winbox2')
 ```
-
   
-Example:
-
 [More information about hostgroups can be found here](http://nagios.sourceforge.net/docs/3_0/objectdefinitions.html#hostgroup)
