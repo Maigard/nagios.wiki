@@ -29,3 +29,5 @@ obj.email = 'root@localhost'
 
 Extra note:  
 Contacts that are created without any email addresses will not be created within the nagios configuration file.
+
+[More information about contacts can be found here](http://nagios.sourceforge.net/docs/3_0/objectdefinitions.html#contact)
