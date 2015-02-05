@@ -12,3 +12,5 @@ Example:
 obj = Nagios::Command.create('check_nrpe_alive')
 obj.command_line = '$USER1$/check_nrpe -H $HOSTADDRESS$ -t 20'
 ```
+  
+[More information about commands can be found here](http://nagios.sourceforge.net/docs/3_0/objectdefinitions.html#command)
