@@ -1,6 +1,4 @@
-**Home**
-
-* [[Nagios Configuration]]
+[[Home]]
 
 **Configuration**
 
