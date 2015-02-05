@@ -16,7 +16,9 @@ hostgroup.alias = 'All windows servers'
 winbox1 = Nagios::Host.create('winbox1')
 hostgroup.push(winbox1)
 
-or 
+or
+
+hostgroup.push(Nagios::Host.create('winbox2')
 ```
 
   
