@@ -1,0 +1,33 @@
+## contacts.cfg
+The contacts.cfg holds the configuration for all contacts.  
+To create contacts, you can use the `nagios_contact` provider within your recipes.  
+Example:
+```
+nagios_contact 'root' do
+  options 'alias'                         => 'Root',
+          'service_notification_period'   => '24x7',
+          'host_notification_period'      => '24x7',
+          'service_notification_options'  => 'w,u,c,r',
+          'host_notification_options'     => 'd,r',
+          'service_notification_commands' => 'service_notify_by_email',
+          'host_notification_commands'    => 'host_notify_by_email',
+          'email'                         => 'root@localhost'
+end
+```
+
+To create contacts as objects, you call the create method on the class.  
+Example:
+```ruby
+obj = Nagios::Contact.create('root')
+obj.alias = 'Root'
+obj.service_notification_period = '24x7'
+obj.host_notification_period = '24x7'
+obj.service_notification_options = 'w,u,c,r'
+obj.host_notification_options = 'd,r'
+obj.service_notification_commands = 'service_notify_by_email'
+obj.host_notification_commands = 'host_notify_by_email'
+obj.email = 'root@localhost'
+```
+
+Extra note:  
+Contacts that are created without any email addresses will not be created within the nagios configuration file.
