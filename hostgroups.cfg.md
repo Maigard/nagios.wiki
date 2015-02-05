@@ -21,4 +21,15 @@ or
 hostgroup.push(Nagios::Host.create('winbox2')
 ```
   
+Configurable items are:
+```
+hostgroup_name <provider name>
+alias
+members
+hostgroup_members
+notes
+notes_url
+action_url
+```
+  
 [More information about hostgroups can be found here](http://nagios.sourceforge.net/docs/3_0/objectdefinitions.html#hostgroup)
