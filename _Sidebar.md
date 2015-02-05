@@ -1,8 +1,8 @@
-**Configuration**
+**Home**
 
 * [[Nagios Configuration]]
 
-**Getting Started**
+**Configuration**
 
 * [[commands.cfg]]
 * [[contacts.cfg]]
