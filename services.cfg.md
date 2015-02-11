@@ -32,8 +32,6 @@ etc....
   
 Configurable items are:
 ```
-
-define service{
 host_name
 hostgroup_name
 service_description <provider name> 
