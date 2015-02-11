@@ -23,8 +23,11 @@ obj.wip wip wip
   
 Configurable items are:
 ```
-command_name <provider name>  
-command_line	
+timeperiod_name	<provider name>
+alias
+[weekday]	timeranges
+[exception]	timeranges
+exclude
 ```
    
 [More information about commands can be found here](http://nagios.sourceforge.net/docs/3_0/objectdefinitions.html#timeperiod)
