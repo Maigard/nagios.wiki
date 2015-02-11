@@ -14,11 +14,17 @@ nagios_timeperiod '24x7' do
 end
 ```
 
-To create time periods as objects, you call the create method on the class.  
+To create time periods as objects, you call the create method on the class. The problem here is that you cannot add period items by name, you will need to convert them also into objects and push them into the object.  
 Example:
 ```ruby
-obj = Nagios::Timeperiod.create('check_nrpe_alive')
-obj.wip wip wip
+obj = Nagios::Timeperiod.create('24x7')
+obj.alias = '24 Hours A Day, 7 Days A Week'
+item = Nagios::Timeperiodentry.new('monday', '00:00-24:00')
+obj.push(item)
+
+or
+
+obj.push(Nagios::Timeperiodentry.new('sunday', '00:00-24:00'))
 ```
   
 Configurable items are:
