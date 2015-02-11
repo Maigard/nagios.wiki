@@ -1,0 +1,30 @@
+This file contains the nagios configuration for all time periods. To create time periods, you can use the `nagios_timeperiod` provider within your recipes.  
+Example:
+```
+nagios_timeperiod '24x7' do
+  options 'alias' => '24 Hours A Day, 7 Days A Week',
+          'times' => { 'sunday'    => '00:00-24:00',
+                       'monday'    => '00:00-24:00',
+                       'tuesday'   => '00:00-24:00',
+                       'wednesday' => '00:00-24:00',
+                       'thursday'  => '00:00-24:00',
+                       'friday'    => '00:00-24:00',
+                       'saturday'  => '00:00-24:00'
+                     }
+end
+```
+
+To create time periods as objects, you call the create method on the class.  
+Example:
+```ruby
+obj = Nagios::Timeperiod.create('check_nrpe_alive')
+obj.wip wip wip
+```
+  
+Configurable items are:
+```
+command_name <provider name>  
+command_line	
+```
+   
+[More information about commands can be found here](http://nagios.sourceforge.net/docs/3_0/objectdefinitions.html#timeperiod)
