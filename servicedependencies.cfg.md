@@ -11,9 +11,9 @@ end
 ```
 
 To create commands as objects, you call the create method on the class.  
-WIP
 Example:
 ```ruby
+WIP
 obj_sd = Nagios::Servicedependency.create('my_service_dependency')
 
 
