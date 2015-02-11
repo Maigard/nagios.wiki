@@ -10,19 +10,20 @@ nagios_servicedependency 'my_service_dependency' do
 end
 ```
 
-To create commands as objects, you call the create method on the class. The problem here is that you cannot add dependencies by name, but you will need to convert them also into objects and use the push_dependency method to add them into the object.
+To create commands as objects, you call the create method on the class. The problem here is that you cannot add dependencies by name, but you will need to convert them also into objects and use the push or push_dependency method to add them into the object.
 Example:
 ```ruby
 obj_sd = Nagios::Servicedependency.create('my_service_dependency')
 
 host = Nagios::Host.create('WWW1')
-
-obj_sd.push(host)
-obj_sd.push_dependency(host)
+obj_sd.push(host)                # host_name
+obj_sd.push_dependency(host)     # dependent_host_name
 
 service = Nagios::Service.create('Main Web Site')
+obj_sd.push_dependency(service)  # dependent_service_description
 
-obj_sh.push_dependency(service)
+obj_sd.execution_failure_criteria = 'n'
+obj_sd.notification_failure_criteria = 'w,u,c'
 ```
   
 Configurable items are:
