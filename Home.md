@@ -4,7 +4,7 @@ For the nagios configuration model, we have looked at the [nagios sourceforce ob
 * [[contacts.cfg]]
 * [[hostgroups.cfg]]
 * [[hosts.cfg]]
-* [[resource.cfg]] (wip)
+* [[resource.cfg]]
 * [[servicedependencies.cfg]]
 * [[servicegroups.cfg]]
 * [[services.cfg]]
