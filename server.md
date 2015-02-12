@@ -1,7 +1,5 @@
 All Nagios server attributes are located under: `node['nagios']['server']`
 
-| attribute | default |   |   |   |
-|-----------|---------|---|---|---|
-| name      | val     |   |   |   |
-|           |         |   |   |   |
-|           |         |   |   |   |
+| attribute | default |
+|-----------|---------|
+| name      | val     |
