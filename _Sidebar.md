@@ -1,6 +1,8 @@
 [[Home]]
+**Attributes**
+* [[server]]
 
-**Configuration**
+**Nagios Configuration**
 
 * [[commands.cfg]]
 * [[contacts.cfg]]
