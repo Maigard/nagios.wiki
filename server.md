@@ -1,7 +1,7 @@
 All Nagios server attributes are located under: `node['nagios']['server']`
 
-| attribute                       | type                |
-|---------------------------------|---------------------|
+| attribute                       | type                 |
+|:--------------------------------|:---------------------|
 | `log_file`                      | \<file_name>         |
 | `cfg_file`                      | \<file_name>         |
 | `cfg_dir`                       | \<directory_name>    |
