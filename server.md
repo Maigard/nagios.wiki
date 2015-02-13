@@ -1,6 +1,6 @@
 All Nagios server attributes are located under: `node['nagios']['server']`
 
-| attribute                       | type                 |
+| Attribute                       | Type                 |
 |:--------------------------------|:---------------------|
 | `log_file`                      | \<file_name>         |
 | `cfg_file`                      | \<file_name>         |
@@ -17,3 +17,19 @@ All Nagios server attributes are located under: `node['nagios']['server']`
 | `enable_notifications`          | \<0/1>               |
 | `execute_service_checks`        | \<0/1>               |
 | `accept_passive_service_checks` | \<0/1>               |
+| `execute_host_checks`           | \<0/1>               |
+| `accept_passive_host_checks`    | \<0/1>               |
+| `enable_event_handlers`         | \<0/1>               |
+| `log_rotation_method`           | \<n/h/d/w/m>         |
+| `log_archive_path`              | \<path>              |
+| `check_external_commands`       | \<0/1>               |
+| `command_check_interval`        | \<xxx>[s]            |
+| `command_file`                  | \<file_name>         |
+| `external_command_buffer_slots` | \<#>                 |
+| `check_for_updates`             | \<0/1>               |
+| `bare_update_checks`            | \<0/1>               |
+| `lock_file`                     | \<file_name>         |
+| `retain_state_information`      | \<0/1>               |
+| `state_retention_file`          | <file_name>          |
+| `retention_update_interval`     | <minutes>            |
+| `use_retained_program_state`    | \<0/1>               |
