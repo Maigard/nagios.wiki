@@ -25,7 +25,7 @@ Databag-names can be changed by setting the following attributes:
 |`node['nagios']['contacts_databag']`              | `'nagios_contacts'`| [[contacts]] |
 |`node['nagios']['contactgroups_databag']`         | `'nagios_contactgroups'`| [[contacts]] |
 |`node['nagios']['servicedependencies_databag']`   | `'nagios_servicedependencies'`| [[service_dependencies]] |
-|`node['nagios']['timeperiods_databag']`           | `'nagios_timeperiods'`|
+|`node['nagios']['timeperiods_databag']`           | `'nagios_timeperiods'`| [[time_periods]] |
 |`node['nagios']['users_databag_group']`           | `'sysadmin'`|
 
 
