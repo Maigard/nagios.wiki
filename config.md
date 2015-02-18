@@ -13,17 +13,17 @@ Databag-names can be changed by setting the following attributes:
 |:----------|:--------|:-----|
 |`node['nagios']['server']['load_databag_config']` | `true`   | 
 |`node['nagios']['users_databag']`                 | `'users'`| [[users]] |
-|`node['nagios']['services_databag']`              | `'nagios_services'`|
-|`node['nagios']['servicegroups_databag']`         | `'nagios_servicegroups'`|
-|`node['nagios']['templates_databag']`             | `'nagios_templates'`|
-|`node['nagios']['hosttemplates_databag']`         | `'nagios_hosttemplates'`|
-|`node['nagios']['eventhandlers_databag']`         | `'nagios_eventhandlers'`|
+|`node['nagios']['services_databag']`              | `'nagios_services'`| [[services]] |
+|`node['nagios']['servicegroups_databag']`         | `'nagios_servicegroups'`| [[services ]] |
+|`node['nagios']['templates_databag']`             | `'nagios_templates'`| | [[templates]] |
+|`node['nagios']['hosttemplates_databag']`         | `'nagios_hosttemplates'`| [[templates]] |
+|`node['nagios']['eventhandlers_databag']`         | `'nagios_eventhandlers'`| 
 |`node['nagios']['unmanagedhosts_databag']`        | `'nagios_unmanagedhosts'`|
 |`node['nagios']['serviceescalations_databag']`    | `'nagios_serviceescalations'`|
 |`node['nagios']['hostgroups_databag']`            | `'nagios_hostgroups'`|
 |`node['nagios']['hostescalations_databag']`       | `'nagios_hostescalations'`|
-|`node['nagios']['contacts_databag']`              | `'nagios_contacts'`|
-|`node['nagios']['contactgroups_databag']`         | `'nagios_contactgroups'`|
+|`node['nagios']['contacts_databag']`              | `'nagios_contacts'`| [[contacts]] |
+|`node['nagios']['contactgroups_databag']`         | `'nagios_contactgroups'`| [[contacts]] |
 |`node['nagios']['servicedependencies_databag']`   | `'nagios_servicedependencies'`|
 |`node['nagios']['timeperiods_databag']`           | `'nagios_timeperiods'`|
 |`node['nagios']['users_databag_group']`           | `'sysadmin'`|
