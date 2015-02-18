@@ -1,4 +1,5 @@
-Templates are being specified by supplying a name into the object. This name will become the `use` tempalte name for other objects.
+This file contains the nagios configuration for all templates. To create templates, you must specify the name attribute on the objects within the nagios providers.  
+Example:
 
 ```javascript
 define someobjecttype {
@@ -9,4 +10,12 @@ define someobjecttype {
 }
 ```
 
-http://nagios.sourceforge.net/docs/3_0/objectinheritance.html
+Example for host template:  
+
+```
+nagios_host 'default_host' do
+  options 'name' => 'default_host'
+end
+```
+
+[More information about object inheritance can be found here](http://nagios.sourceforge.net/docs/3_0/objectinheritance.html)
