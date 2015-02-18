@@ -12,7 +12,7 @@ define someobjecttype {
 
 Example for host template:  
 
-```
+```ruby
 nagios_host 'default-host' do
   options 'name'                         => 'default-host',
           'notifications_enabled'        => 1,
