@@ -1,8 +1,5 @@
 [[Home]]  
 
-**Attributes**
-* [[server]]
-
 **Nagios Configuration**
 
 * [[commands.cfg]]
