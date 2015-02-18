@@ -18,9 +18,9 @@ Databag-names can be changed by setting the following attributes:
 |`node['nagios']['templates_databag']`             | `'nagios_templates'`|  [[templates]] |
 |`node['nagios']['hosttemplates_databag']`         | `'nagios_hosttemplates'`| [[host_templates]] |
 |`node['nagios']['eventhandlers_databag']`         | `'nagios_eventhandlers'`| 
-|`node['nagios']['unmanagedhosts_databag']`        | `'nagios_unmanagedhosts'`|
+|`node['nagios']['unmanagedhosts_databag']`        | `'nagios_unmanagedhosts'`| [[unmanagedhosts]] |
 |`node['nagios']['serviceescalations_databag']`    | `'nagios_serviceescalations'`|
-|`node['nagios']['hostgroups_databag']`            | `'nagios_hostgroups'`|
+|`node['nagios']['hostgroups_databag']`            | `'nagios_hostgroups'`| [[host_groups]] |
 |`node['nagios']['hostescalations_databag']`       | `'nagios_hostescalations'`|
 |`node['nagios']['contacts_databag']`              | `'nagios_contacts'`| [[contacts]] |
 |`node['nagios']['contactgroups_databag']`         | `'nagios_contactgroups'`| [[contacts]] |
