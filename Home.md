@@ -10,3 +10,11 @@ For the nagios configuration model, we have looked at the [nagios sourceforce ob
 * [[services.cfg]]
 * [[templates.cfg]]
 * [[timeperiods.cfg]]
+
+The default configuration is loaded via the recipe `recipes/_load_default_config.rb`  
+You can skip loading this configuration by setting the attribute:  
+`default['nagios']['server']['load_default_config'] = false`  
+  
+| Attribute                                           | Default  |
+|:----------------------------------------------------|:---------|
+|`default['nagios']['server']['load_default_config']` | `true`   |
