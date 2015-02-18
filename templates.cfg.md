@@ -13,8 +13,17 @@ define someobjecttype {
 Example for host template:  
 
 ```
-nagios_host 'default_host' do
-  options 'name' => 'default_host'
+nagios_host 'default-host' do
+  options 'name'                         => 'default-host',
+          'notifications_enabled'        => 1,
+          'event_handler_enabled'        => 1,
+          'flap_detection_enabled'       => nagios_boolean(nagios_attr(:default_host)[:flap_detection]),
+          'process_perf_data'            => nagios_boolean(nagios_attr(:default_host)[:process_perf_data]),
+          'retain_status_information'    => 1,
+          'retain_nonstatus_information' => 1,
+          'notification_period'          => '24x7',
+          'register'                     => 0,
+          'action_url'                   => nagios_attr(:default_host)[:action_url]
 end
 ```
 
