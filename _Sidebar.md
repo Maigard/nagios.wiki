@@ -15,3 +15,9 @@
 * [[services.cfg]]
 * [[templates.cfg]]
 * [[timeperiods.cfg]]
+
+**Nagios Databags**  
+
+* [[config]]
+* [[users]]
+* [[contacts]]
