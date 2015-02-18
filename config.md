@@ -27,6 +27,3 @@ Databag-names can be changed by setting the following attributes:
 |`default['nagios']['servicedependencies_databag']`   | `'nagios_servicedependencies'`| [[service_dependencies]] |
 |`default['nagios']['timeperiods_databag']`           | `'nagios_timeperiods'`| [[time_periods]] |
 |`default['nagios']['users_databag_group']`           | `'sysadmin'`|
-
-
-http://nagios.sourceforge.net/docs/3_0/objectinheritance.html
