@@ -11,14 +11,14 @@ Here's an example of a hosttemplate that changes the check_command to: check-hos
 }
 ```
   
-You then use the host template by setting the `node['nagios']['host_template']` attribute on the node. You could apply this with a role as follows:  
+You then use the host template by setting the `node['nagios']['use']` attribute on the node. You could apply this with a role as follows:  
   
 ```ruby
 role 'windows'
 
 default_attributes(
   nagios: {
-    host_template: 'windows-host'
+    use: 'windows-host'
   }
 )
 ```
