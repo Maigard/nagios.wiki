@@ -1,8 +1,8 @@
 ### Host Templates  
 
-Host templates are optional, but allow you to specify combinations of attributes to apply to a host. Create a nagios_hosttemplates\ data bag that will contain definitions for host templates to be used. Each host template need only specify id and whichever parameters you want to override.  
+Host templates are optional, but allow you to specify combinations of attributes to apply to a host. Create a `nagios_hosttemplates` data bag that will contain definitions for host templates to be used. Each host template need only specify id and whichever parameters you want to override.  
   
-Here's an example of a template that reduces the check frequency to once per day and changes the retry interval to 1 hour.  
+Here's an example of a hosttemplate that changes the check_command to: check-host-alive-windows. You will need to make sure that this command exists.  
   
 ```javascript
 {
@@ -11,7 +11,7 @@ Here's an example of a template that reduces the check frequency to once per day
 }
 ```
   
-You then use the host template by setting the `node['nagios']['host_template']` attribute for a node. You could apply this with a role as follows:  
+You then use the host template by setting the `node['nagios']['host_template']` attribute on the node. You could apply this with a role as follows:  
   
 ```ruby
 role 'windows'
