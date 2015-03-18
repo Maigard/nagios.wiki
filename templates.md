@@ -1,6 +1,6 @@
 ### Templates  
 
-Templates are optional, but allow you to specify combinations of attributes to apply to a service. Create a nagios_templates\ data bag that will contain definitions for templates to be used. Each template need only specify id and whichever parameters you want to override.  
+Templates are optional, but allow you to specify combinations of attributes to apply to a service. Create a `nagios_templates` data bag that will contain definitions for templates to be used. Each template need only specify id and whichever parameters you want to override.  
   
 Here's an example of a template that reduces the check frequency to once per day and changes the retry interval to 1 hour.  
   
