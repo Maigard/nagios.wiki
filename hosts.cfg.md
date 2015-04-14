@@ -29,6 +29,7 @@ etc...
 Configurable items are:
 ```
 host_name <provider name>
+address
 hostgroup_name
 service_description
 display_name
