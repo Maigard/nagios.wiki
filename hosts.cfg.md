@@ -28,13 +28,11 @@ etc...
   
 Configurable items are:
 ```
-host_name <provider name>
+alias
+display_name <provider name>
 address
-hostgroup_name
-service_description
-display_name
-servicegroups
-is_volatile
+parents
+hostgroups
 check_command
 initial_state
 max_check_attempts
@@ -43,7 +41,7 @@ retry_interval
 active_checks_enabled
 passive_checks_enabled
 check_period
-obsess_over_service
+obsess_over_host
 check_freshness
 freshness_threshold
 event_handler
@@ -55,19 +53,23 @@ flap_detection_options
 process_perf_data
 retain_status_information
 retain_nonstatus_information
+contacts
+contact_groups
 notification_interval
 first_notification_delay
 notification_period
 notification_options
 notifications_enabled
-contacts
-contact_groups
 stalking_options
 notes
 notes_url
 action_url
 icon_image
 icon_image_alt
+vrml_image
+statusmap_image
+2d_coords
+3d_coords
 ```
   
 [More information about hosts can be found here](http://nagios.sourceforge.net/docs/3_0/objectdefinitions.html#host)
