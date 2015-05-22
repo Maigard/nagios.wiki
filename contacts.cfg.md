@@ -53,7 +53,7 @@ retain_nonstatus_information
 ```
 [More information about contacts can be found here](http://nagios.sourceforge.net/docs/3_0/objectdefinitions.html#contact)
 
-By using template items, you move the object into the templates.cfg file.
+By using template items, you move the object into the [[templates.cfg]] file.  
 Template items are:
 ```
 name
