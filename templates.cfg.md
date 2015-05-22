@@ -5,7 +5,7 @@ Example:
 define someobjecttype {
   object-specific variables ...
   name		template_name
-  use		name_of_template_to_use
+  use		name_of_other_template_to_include
   register	[0/1]
 }
 ```
@@ -22,7 +22,6 @@ nagios_host 'default-host' do
           'retain_status_information'    => 1,
           'retain_nonstatus_information' => 1,
           'notification_period'          => '24x7',
-          'register'                     => 0,
           'action_url'                   => nagios_attr(:default_host)[:action_url]
 end
 ```
