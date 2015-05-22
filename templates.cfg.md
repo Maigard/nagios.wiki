@@ -1,4 +1,4 @@
-This file contains the nagios configuration for all templates. To create templates, you must specify the name attribute on the objects within the nagios providers. By providing a name, the `register` option will be set to `0` converting the object into a full template.  
+This file contains the nagios configuration for all templates. To create templates, you must specify the `name` attribute on the objects within the nagios providers. When doing this, the `register` option will be enforced to `0` so for nagios the object will only be handled as a template.  
 Example:
 
 ```javascript
