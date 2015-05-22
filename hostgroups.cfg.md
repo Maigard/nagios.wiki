@@ -25,6 +25,7 @@ Configurable items are:
 ```
 hostgroup_name <provider name>
 alias
+use
 members
 hostgroup_members
 notes
@@ -33,3 +34,11 @@ action_url
 ```
   
 [More information about hostgroups can be found here](http://nagios.sourceforge.net/docs/3_0/objectdefinitions.html#hostgroup)
+
+By using template items, you move the object into the [[templates.cfg]] file.  
+Template items are:
+```
+name
+register
+```
+[More information about templates can be found here](http://nagios.sourceforge.net/docs/3_0/objectinheritance.html)
