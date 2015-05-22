@@ -34,6 +34,7 @@ Configurable items are:
 ```
 contact_name <provider name>
 alias
+use
 contactgroups
 host_notifications_enabled
 service_notifications_enabled
@@ -50,5 +51,12 @@ can_submit_commands
 retain_status_information
 retain_nonstatus_information	
 ```
-  
 [More information about contacts can be found here](http://nagios.sourceforge.net/docs/3_0/objectdefinitions.html#contact)
+
+By using template items, you move the object into the templates.cfg file.
+Template items are:
+```
+name
+register
+```
+[More information about templates can be found here](http://nagios.sourceforge.net/docs/3_0/objectinheritance.html)
