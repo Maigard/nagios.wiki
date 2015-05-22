@@ -30,6 +30,7 @@ Configurable items are:
 ```
 alias
 display_name <provider name>
+use
 address
 parents
 hostgroups
@@ -70,6 +71,13 @@ vrml_image
 statusmap_image
 2d_coords
 3d_coords
-```
-  
+```  
 [More information about hosts can be found here](http://nagios.sourceforge.net/docs/3_0/objectdefinitions.html#host)
+
+By using template items, you move the object into the [[templates.cfg]] file.  
+Template items are:
+```
+name
+register
+```
+[More information about templates can be found here](http://nagios.sourceforge.net/docs/3_0/objectinheritance.html)
