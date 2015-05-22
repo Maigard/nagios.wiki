@@ -33,6 +33,7 @@ etc....
 Configurable items are:
 ```
 host_name
+use
 hostgroup_name
 service_description <provider name> 
 display_name
@@ -74,3 +75,11 @@ icon_image_alt
 ```
    
 [More information about commands can be found here](http://nagios.sourceforge.net/docs/3_0/objectdefinitions.html#service)
+
+By using template items, you move the object into the [[templates.cfg]] file.  
+Template items are:
+```
+name
+register
+```
+[More information about templates can be found here](http://nagios.sourceforge.net/docs/3_0/objectinheritance.html)
