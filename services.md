@@ -30,13 +30,13 @@ You may also use an already defined command definition by omitting the command\_
 }
 ```
   
-You may also specify that a check only be run if the nagios server is in a specific environment. This is useful if you have nagios servers in several environments but you would like a service check to only apply in one particular environment:  
+You may also specify that a check only be run if the nagios server is in a specific environments. This is useful if you have nagios servers in several environments but you would like a service check to only apply in one particular environments. Use the <tt>activate_check_in_environment</tt> as an Array and specify the different environments like here below:  
   
 ```javascript
 {
   "id": "ssh",
   "hostgroup_name": "linux",
-  "activate_check_in_environment": "staging",
+  "activate_check_in_environment": [ "staging", "production" ],
   "command_line": "$USER1$/check_ssh $HOSTADDRESS$"
 }
 ```
