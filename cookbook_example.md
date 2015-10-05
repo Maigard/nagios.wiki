@@ -63,7 +63,7 @@ include_recipe 'nagios::default'
 ```
 
 # Adding system icons to nagios
-Because the providers allow you to add and merge this into the existing information, it allows you to add parts of the configuration at a later time. So you could add some post-actions that compliment the data that is already added to the model. In the following example we add icon information to the hosts, based on the ohai information of the chef nodes.
+The providers allow you to add partial info and merge this into the existing information. This allows you to add parts of the configuration at a later time and keep in mind that the last writer wins. So you could add some post-actions that compliment the data that is already added to the model by the default cookbook. In the following example we add icon information to the hosts, based on the ohai information of the chef nodes.
 
 recipes/default.rb
 ```ruby
