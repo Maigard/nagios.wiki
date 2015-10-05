@@ -52,7 +52,7 @@ recipes/default.rb
 # RECIPES/DEFAULT.RB
 
 nagios_command 'service_nofify_by_awssns' do
-  command_line '/usr/bin/my_special_command'
+  options 'command_line' => '/usr/bin/my_special_command'
 end
 
 include_recipe 'nagios::default'
@@ -69,9 +69,9 @@ recipes/default.rb
 ```ruby
 # RECIPES/DEFAULT.RB
 
-nagios_command 'service_nofify_by_awssns' do
-  command_line '/usr/bin/my_special_command'
-end
+#
+# do some pre-actions here.
+#
 
 include_recipe 'nagios::default'
 
