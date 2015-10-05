@@ -43,7 +43,7 @@ default['nagios']['server']['load_default_config'] = (true|false)
 default['nagios']['server']['load_databag_config'] = (true|false)
 ```
 
-# Adding custom commands.
+# Adding custom commands
 If you are loading the default settings and databag configuration, it's possible that you miss configuration items that you need for example while creating contacts from the `nagios_contacts` databag and setting for example the service_notification_commands. You can ass these missing item within the pre-actions section of your cookbook, so before you include the default nagios recipe.  
 Here an example:
 
@@ -62,7 +62,7 @@ include_recipe 'nagios::default'
 #
 ```
 
-# Adding system icons to nagios.
+# Adding system icons to nagios
 Because the providers allow you to add and merge this into the existing information, it allows you to add parts of the configuration at a later time. So you could add some post-actions that compliment the data that is already added to the model. In the following example we add icon information to the hosts, based on the ohai information of the chef nodes.
 
 recipes/default.rb
