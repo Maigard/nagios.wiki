@@ -62,6 +62,43 @@ include_recipe 'nagios::default'
 #
 ```
 
+# Adding system icons to nagios.
+Because the providers allow you to add and merge this into the existing information, it allows you to add parts of the configuration at a later time. So you could add some post-actions that compliment the data that is already added to the model. In the following example we add icon information to the hosts, based on the ohai information of the chef nodes.
+
+recipes/default.rb
+```ruby
+# RECIPES/DEFAULT.RB
+
+nagios_command 'service_nofify_by_awssns' do
+  command_line '/usr/bin/my_special_command'
+end
+
+include_recipe 'nagios::default'
 
 
+nodes = search(:node, "*:*")
 
+  nodes.each do |n|
+    icon = nil
+    case n['os']
+    when /windows/
+      icon = 'win40.png'
+    when /linux/
+      icon = 'linux40.png'
+    end
+
+    case n['family']
+    when /rhel/
+      icon = 'redhat.png'
+    when /aix/
+      icon = 'aix.png'
+    when /apple/
+      icon = 'apple.png'
+    end # YOU CAN APPEND THIS LIST WITH ALL THE COMBINATIONS THAT YOU HAVE
+    icon
+ 
+    nagios_host n['hostname'] do
+      options 'icon_image' => icon
+    end
+  end
+end
