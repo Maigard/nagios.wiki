@@ -44,7 +44,7 @@ default['nagios']['server']['load_databag_config'] = (true|false)
 ```
 
 # Adding custom commands
-If you are loading the default settings and databag configuration, it's possible that you miss configuration items that you need for example while creating contacts from the `nagios_contacts` databag and setting for example the service_notification_commands. You can ass these missing item within the pre-actions section of your cookbook, so before you include the default nagios recipe.  
+If you are loading the default settings and databag configuration, it's possible that you miss configuration items that you need for example while creating contacts from the `nagios_contacts` databag and setting for example the service_notification_commands. You can add these missing items within the pre-actions section of your cookbook, so before you include the default nagios recipe.  
 Here an example:
 
 recipes/default.rb
