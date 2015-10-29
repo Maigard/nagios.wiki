@@ -1,6 +1,6 @@
 ### Service Groups
   
-Create a nagios\_servicegroups data bag that will contain definitions for service groups. Each server group will be named based on the id of the data bag.  
+Create a nagios\_servicegroups data bag that will contain definitions for service groups. Each service group will be named based on the id of the data bag.  
   
 ```javascript
 {
