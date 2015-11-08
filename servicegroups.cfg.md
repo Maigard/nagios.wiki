@@ -4,7 +4,7 @@ Example:
 nagios_servicegroup 'default-servicegroup' do
   options 'alias'   => 'Service group name',
           'members' => 'service1, service2',
-          'notes'   => 'Some information about the services',
+          'notes'   => 'Some information about the services'
 end
 ```
 
